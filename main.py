@@ -15,6 +15,7 @@ import shutil
 import struct
 import sys
 
+# The stamp on her forehead is the whole joke: evidence first, alibi second.
 SIGNATURE = bytes([137, 80, 78, 71, 13, 10, 26, 10])
 WANTED = (1024, 1024)
 CEILING = 1048576

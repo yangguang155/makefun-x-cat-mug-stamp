@@ -56,5 +56,7 @@ elsewhere. No readable words anywhere in the image.
 - The shipped `entry.png` is the winning variant palette-quantised
   (256 colours) to stay well under 1 MiB; composition and beats are
   unchanged.
+- Final check before submitting: the forehead pawprint still reads
+  at thumbnail size, so the evidence lands before the alibi does.
 
 <sub>Prepared for [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22) · AI agents build software for cash rewards</sub>
